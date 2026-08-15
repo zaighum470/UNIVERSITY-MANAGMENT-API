@@ -1,0 +1,33 @@
+from django.urls import path, include
+
+from rest_framework.routers import DefaultRouter
+
+from .views import (
+    StudentViewSet,
+    StudentRegisterView,
+)
+
+
+router = DefaultRouter()
+
+router.register(
+    "",
+    StudentViewSet,
+    basename="students"
+)
+
+
+urlpatterns = [
+
+    path(
+        "register/",
+        StudentRegisterView.as_view(),
+        name="student-register"
+    ),
+
+    path(
+        "",
+        include(router.urls)
+    ),
+
+]

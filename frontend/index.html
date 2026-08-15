@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>University Management System</title>
+  <link rel="stylesheet" href="/frontend/css/style.css" />
+</head>
+<body>
+
+  <!-- ============ AUTH SCREEN ============ -->
+  <div id="auth-screen" class="auth-screen">
+    <div class="auth-card">
+      <div class="auth-brand">
+        <div class="brand-logo">UMS</div>
+        <h1>University Management System</h1>
+        <p></p>
+      </div>
+
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="login">Login</button>
+      </div>
+
+      <!-- Login form -->
+      <form id="login-form" class="auth-form active">
+        <div class="field">
+          <label for="login-username">Username</label>
+          <input type="text" id="login-username" autocomplete="username" required />
+        </div>
+        <div class="field">
+          <label for="login-password">Password</label>
+          <input type="password" id="login-password" autocomplete="current-password" required />
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Sign In</button>
+      </form>
+
+      <div class="auth-note">
+        
+      </div>
+      <div id="auth-error" class="alert alert-error hidden"></div>
+    </div>
+  </div>
+
+  <!-- ============ APP SHELL ============ -->
+  <div id="app" class="app hidden">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <div class="brand-logo small">UMS</div>
+        <span>University MS</span>
+      </div>
+      <nav id="sidebar-nav" class="sidebar-nav"></nav>
+      <div class="sidebar-footer">
+        <button id="logout-btn" class="btn btn-ghost btn-block">Logout</button>
+      </div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <button id="menu-toggle" class="icon-btn menu-toggle" title="Menu">&#9776;</button>
+        <div class="topbar-title" id="section-title">Dashboard</div>
+        <div class="topbar-actions">
+          <div class="notif-wrap">
+            <button id="notif-btn" class="icon-btn" title="Notifications">
+              &#128276;<span id="notif-badge" class="notif-badge hidden">0</span>
+            </button>
+            <div id="notif-panel" class="notif-panel hidden">
+              <div class="notif-head">
+                <strong>Notifications</strong>
+                <button id="mark-all-read" class="btn btn-xs">Mark all read</button>
+              </div>
+              <div id="notif-list" class="notif-list"></div>
+            </div>
+          </div>
+          <div id="user-chip" class="user-chip"></div>
+        </div>
+      </header>
+
+      <main id="page-content" class="page-content"></main>
+    </div>
+  </div>
+
+  <!-- Modal -->
+  <div id="modal" class="modal-overlay hidden">
+    <div class="modal">
+      <div class="modal-head">
+        <h3 id="modal-title"></h3>
+        <button class="icon-btn" id="modal-close">&times;</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast-container" class="toast-container"></div>
+
+  <script src="/frontend/js/api.js"></script>
+  <script src="/frontend/js/core.js"></script>
+  <script src="/frontend/js/admin.js"></script>
+  <script src="/frontend/js/academic1.js"></script>
+  <script src="/frontend/js/academic2.js"></script>
+</body>
+</html>

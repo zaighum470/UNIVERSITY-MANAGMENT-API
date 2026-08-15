@@ -1,0 +1,941 @@
+﻿[
+{
+  "model": "sessions.session",
+  "pk": "37x6k73acn0wjhan2kf4iz1dc5ckx3e6",
+  "fields": {
+    "session_data": ".eJxVjMsOwiAQRf-FtSE8FBiX7vsNZBimUjWQlHZl_HfbpAvdnnPufYuI61Li2nmOUxZXYbU4_cKE9OS6m_zAem-SWl3mKck9kYftcmiZX7ej_Tso2Mu2NshAmjiMl2TRqzRaRUjGoAsAjgywZ4SAjjxYb8-GN54UU9gS7cTnCyPNOEk:1wuPBM:UOLLRp5qxELVq0wocbVhUbZ_bk_iMhfCuPDArV11M94",
+    "expire_date": "2026-08-27T06:44:52.995Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "7lyfkoah448fmaepiw4xwqgyra4jnqkz",
+  "fields": {
+    "session_data": ".eJxVjMsOwiAQRf-FtSFAGR4u3fsNZNoZpGogKe3K-O_apAvd3nPOfYmE21rS1nlJM4mzMFGcfscRpwfXndAd663JqdV1mUe5K_KgXV4b8fNyuH8HBXv51qAJEcmSYdRkNHrnQ1YuqIgIDNmCNRmYtHXgnbVD9DgEZRgie0Pi_QETeTev:1wuPAu:0vvY1CFl_1vGVbLJ4-rnl434GsVmlWPUZu3-xcrAwpw",
+    "expire_date": "2026-08-27T06:44:24.924Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "e3nca75bhylv2juqr82cb39ddft4g352",
+  "fields": {
+    "session_data": ".eJxVjDsOwjAQBe_iGlnxrvGHkj5niNbeNQkgW8qnQtwdIqWA9s3Me6mBtnUctkXmYWJ1UUadfrdE-SF1B3ynems6t7rOU9K7og-66L6xPK-H-3cw0jJ-a8iZWAIXOWPMFjqERARUggNnMBcyNgZ0znjGhD4GwM6yB8-mA4nq_QHzNzdp:1wuj8U:69kb1vxP0D1qO_92ZWoPbASPRVm57EcF1ZQCag8n-xw",
+    "expire_date": "2026-08-28T04:03:14.587Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "hot01ziql8kfzz8oxmrifasqlr8mg6pb",
+  "fields": {
+    "session_data": ".eJxVjDsOwjAQBe_iGlnxrvGHkj5niNbeNQkgW8qnQtwdIqWA9s3Me6mBtnUctkXmYWJ1UUadfrdE-SF1B3ynems6t7rOU9K7og-66L6xPK-H-3cw0jJ-a8iZWAIXOWPMFjqERARUggNnMBcyNgZ0znjGhD4GwM6yB8-mA4nq_QHzNzdp:1wuiwh:uUYs6LgDW-unvDH6GqqW3ejgvrwHoRe_FBUqP8Le9P4",
+    "expire_date": "2026-08-28T03:51:03.770Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "k6ilcatybr0hq5p7qhl831j5h8129ery",
+  "fields": {
+    "session_data": ".eJxVjM0OwiAQhN-FsyGLbvnx6L3PQBZYpGpoUtqT8d2lSQ96nPm-mbfwtK3Fb40XPyVxFUqcfrtA8cl1B-lB9T7LONd1mYLcFXnQJsc58et2uH8HhVrpa6ed5awA7AWVO2NWoYcMhhOT0RkTIoNWFMkCd4dsRA4QBmfQDiA-X8XMNzY:1wqrBk:qYkiePV7Nh8PDxuD0i6ETgxe2fN7DwjbbhQAycU0lOA",
+    "expire_date": "2026-08-17T11:50:36.471Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "qu70tujyx4rwhrjujrqpm20r4iank9nf",
+  "fields": {
+    "session_data": ".eJxVjDsOwyAQBe9CHSEw5pcyvc-AdhcITiKQjF1FuXtsyUXSvpl5bxZgW0vYelrCHNmVDY5dfkcEeqZ6kPiAem-cWl2XGfmh8JN2PrWYXrfT_Tso0MteE3ryMjvhoxFaKjFoNYLNMqPHFB1pNCCU19ESaZIZlBgJpZW74o1hny8N7Tg2:1wuPAt:rfno3xNhVE1PfwjxPN0pAEGZ2OlqMDdul7YFkURc05E",
+    "expire_date": "2026-08-27T06:44:23.456Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "uyp2ljvh3arv44ynzxmx0vhd3ic0x2ab",
+  "fields": {
+    "session_data": ".eJxVjDsOwjAQBe_iGlmJ_6akzxms9a6NA8iW4qRC3J1ESgHtm5n3ZgG2tYStpyXMxK5MCnb5HSPgM9WD0APqvXFsdV3myA-Fn7TzqVF63U7376BAL3sdPRlCAjdk6UYVISoxKiT04KyyWaHx2eKwK6RQUzbCkjVSep-1dsQ-XzJQOOA:1wuPBP:bJBxmaAEqf13-SJjqDXFSdyPhLtRB4yUNqkMKpJN40s",
+    "expire_date": "2026-08-27T06:44:55.167Z"
+  }
+},
+{
+  "model": "attendance.attendance",
+  "pk": 9,
+  "fields": {
+    "student": 5,
+    "course": 8,
+    "date": "2026-08-14",
+    "status": "present",
+    "remarks": "",
+    "marked_by": 3,
+    "created_at": "2026-08-14T05:03:39.266Z",
+    "updated_at": "2026-08-14T05:03:39.266Z"
+  }
+},
+{
+  "model": "attendance.attendance",
+  "pk": 10,
+  "fields": {
+    "student": 13,
+    "course": 8,
+    "date": "2026-08-14",
+    "status": "present",
+    "remarks": "",
+    "marked_by": 3,
+    "created_at": "2026-08-14T05:03:47.584Z",
+    "updated_at": "2026-08-14T05:03:47.584Z"
+  }
+},
+{
+  "model": "courses.course",
+  "pk": 1,
+  "fields": {
+    "name": "Mathematics",
+    "code": "MATH101",
+    "description": "Basic Mathematics",
+    "teacher": 1,
+    "credits": 3,
+    "created_at": "2026-08-12T12:43:03.660Z",
+    "updated_at": "2026-08-12T12:43:03.660Z"
+  }
+},
+{
+  "model": "courses.course",
+  "pk": 8,
+  "fields": {
+    "name": "QUALITY ASSURANCE",
+    "code": "CS-2900",
+    "description": "QUALITY ASSURANCE",
+    "teacher": 3,
+    "credits": 3,
+    "created_at": "2026-08-14T03:43:31.571Z",
+    "updated_at": "2026-08-14T03:43:31.571Z"
+  }
+},
+{
+  "model": "courses.course",
+  "pk": 10,
+  "fields": {
+    "name": "algebra",
+    "code": "MATH-2829",
+    "description": "math",
+    "teacher": null,
+    "credits": 3,
+    "created_at": "2026-08-14T04:12:33.653Z",
+    "updated_at": "2026-08-14T04:12:33.653Z"
+  }
+},
+{
+  "model": "courses.course",
+  "pk": 11,
+  "fields": {
+    "name": "algebra",
+    "code": "MATH-2876",
+    "description": "math",
+    "teacher": 3,
+    "credits": 3,
+    "created_at": "2026-08-14T05:05:59.249Z",
+    "updated_at": "2026-08-14T05:05:59.249Z"
+  }
+},
+{
+  "model": "courses.enrollment",
+  "pk": 4,
+  "fields": {
+    "student": 13,
+    "course": 8,
+    "enrolled_at": "2026-08-14T03:48:42.919Z",
+    "is_active": true
+  }
+},
+{
+  "model": "courses.enrollment",
+  "pk": 5,
+  "fields": {
+    "student": 13,
+    "course": 1,
+    "enrolled_at": "2026-08-14T03:55:35.220Z",
+    "is_active": true
+  }
+},
+{
+  "model": "courses.enrollment",
+  "pk": 7,
+  "fields": {
+    "student": 5,
+    "course": 8,
+    "enrolled_at": "2026-08-14T04:03:44.373Z",
+    "is_active": true
+  }
+},
+{
+  "model": "courses.enrollment",
+  "pk": 8,
+  "fields": {
+    "student": 5,
+    "course": 10,
+    "enrolled_at": "2026-08-14T04:16:01.265Z",
+    "is_active": true
+  }
+},
+{
+  "model": "courses.enrollment",
+  "pk": 11,
+  "fields": {
+    "student": 15,
+    "course": 11,
+    "enrolled_at": "2026-08-14T05:10:21.358Z",
+    "is_active": true
+  }
+},
+{
+  "model": "assignments.assignment",
+  "pk": 2,
+  "fields": {
+    "title": "qualtiy test",
+    "description": "test",
+    "course": 8,
+    "created_by": 3,
+    "due_date": "2026-08-15T05:54:00Z",
+    "total_marks": 10,
+    "attachment": "assignments/INVOICE_06_1_1.pdf",
+    "created_at": "2026-08-14T03:53:22.392Z",
+    "updated_at": "2026-08-14T03:53:22.392Z"
+  }
+},
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$ptD4zInMWqSkl8LOUd3TJA$1N+KbZp9ZchnbCDIE5+54uLqI6ygBd4O1Jd0NuF6haQ=",
+    "last_login": "2026-08-14T04:02:47.499Z",
+    "is_superuser": true,
+    "username": "admin",
+    "first_name": "",
+    "last_name": "",
+    "email": "admin@gmail.com",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-08-02T05:58:42.019Z",
+    "role": "student",
+    "phone": null,
+    "profile_picture": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$2mVLxQREsPjmk0fy8vVlpw$R6JH3ttSIDaFkmCJjn5UDH/3tY1BaV6pJvSnHopMbJY=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "ali",
+    "first_name": "",
+    "last_name": "",
+    "email": "ali@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-08-02T06:12:48.605Z",
+    "role": "student",
+    "phone": "03001234567",
+    "profile_picture": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$Aljumn6l8lgd43pv2yuZPB$SZVOPOByQdCJeRe8c7HrpZzCii5yW37N9Atl0COkqm8=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "ali2",
+    "first_name": "",
+    "last_name": "",
+    "email": "ali2@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-08-02T06:45:36.785Z",
+    "role": "student",
+    "phone": "03001234568",
+    "profile_picture": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$9Qxj6BD1lC2P8PIwGMA5tO$+SG3vaqc6I1BThfTYxN1Jx1JPooJrgmVQYIj/t1ASoQ=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "abbas2",
+    "first_name": "",
+    "last_name": "",
+    "email": "abbas2@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-08-02T06:49:07.387Z",
+    "role": "student",
+    "phone": "03023320393",
+    "profile_picture": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$19Q9zQMhdtaRa122Fjs3le$3IhTclv3MN/K0J9C8UT6/KvMZeJeJLuaawNAYHS18RM=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "teacher1",
+    "first_name": "",
+    "last_name": "",
+    "email": "changehoja@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-08-02T07:16:05.336Z",
+    "role": "teacher",
+    "phone": "03123456789",
+    "profile_picture": "profile_pictures/pic1.jpeg",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$zB1ZsQE5vZSE6QHY42XI0x$RgOVSMAT7eAkfrqaf7jY9RyIPKmxgmeydVLo35vU8MM=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "teacher2",
+    "first_name": "",
+    "last_name": "",
+    "email": "abbas@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-08-02T07:20:25.114Z",
+    "role": "teacher",
+    "phone": "03123456789",
+    "profile_picture": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$qzURsFYFNbOyH8t4dT84Rz$f68CLXIoaXoJjP4aBZx5kXhk8OiiWKezj3lxJhlDe1U=",
+    "last_login": null,
+    "is_superuser": true,
+    "username": "zaighum",
+    "first_name": "",
+    "last_name": "",
+    "email": "zaighum@gmail.com",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-08-07T05:13:29.807Z",
+    "role": "student",
+    "phone": null,
+    "profile_picture": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$HLRx8367l5aeWlY8rB5YwP$FBI1hxgKEe0iDqBbeZMtANStKBGjFYC0Y038CS7Qn+I=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "zain123",
+    "first_name": "",
+    "last_name": "",
+    "email": "zain123@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-08-07T05:57:43.031Z",
+    "role": "student",
+    "phone": "03123456789",
+    "profile_picture": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$0XiqHAmpakh743u5vP85ew$KvwnRa1eyN+o+vchm+iuJE8Tj51kw//qJD1Mvdm2sI8=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "zaighum123",
+    "first_name": "",
+    "last_name": "",
+    "email": "zaighum123@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-08-07T11:05:32.334Z",
+    "role": "student",
+    "phone": "03123456789",
+    "profile_picture": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$zgOXe7N8Karr3bxNCodV9Z$45BYWsn1zUdvl8j5uHtphawFxZDBUJIVGVG+fQxzLiU=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "asad123",
+    "first_name": "",
+    "last_name": "",
+    "email": "asad123@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-08-07T11:07:51.747Z",
+    "role": "student",
+    "phone": "03123456789",
+    "profile_picture": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$eElNpUWibTC4XUBnQwuze9$Z9UmjuDQWz0G7QRl+MdrH+jdpooykrrb9D1DGj1JdmU=",
+    "last_login": null,
+    "is_superuser": true,
+    "username": "abbas",
+    "first_name": "",
+    "last_name": "",
+    "email": "abbas@gmail.com",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-08-07T13:20:14.658Z",
+    "role": "student",
+    "phone": null,
+    "profile_picture": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$iKBg9B9SQciDpcIiBINkKL$iB/QBA97U6bMDRlRezTFBXaihoSytK50wWX5gs2kTWA=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "student001",
+    "first_name": "",
+    "last_name": "",
+    "email": "syedzaighumabbas77@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-08-09T11:44:04.947Z",
+    "role": "student",
+    "phone": "03123456789",
+    "profile_picture": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$ZrOsD96uYWImqXQhHqVnWP$xfbZWLTNqvXE215zdvDTLCtgPEQKJIaw/5V6mMWkn44=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "student005",
+    "first_name": "",
+    "last_name": "",
+    "email": "syedzaighumabbas09+1sms@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-08-09T11:53:14.060Z",
+    "role": "student",
+    "phone": "03211234567",
+    "profile_picture": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$RrPykJubkYkijTcr3Pyp0U$OWF9uq78lJAYUBAW1oqZnLPdZGd1lzZoDJS+IyJXSMo=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "teacher005",
+    "first_name": "",
+    "last_name": "",
+    "email": "syedzaighumabbas09+2sms@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-08-09T11:55:45.218Z",
+    "role": "teacher",
+    "phone": "03331234567",
+    "profile_picture": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$17UoIASxY1XLGrkAdMhtIm$aJ8OMYIttYIHuCmkCivgTTRGAR4s5secJnZ6tcPiapU=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "student006",
+    "first_name": "",
+    "last_name": "",
+    "email": "syedzaighumabbas09+3sms@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-08-09T11:58:23.357Z",
+    "role": "student",
+    "phone": "03451234567",
+    "profile_picture": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$oUj9FOVde25qvvyHpfLSCH$mPIgB42TH8VMYbwcMjg2F1yPb7LfPrac7pjdRSKZngk=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "stutest",
+    "first_name": "",
+    "last_name": "",
+    "email": "st@x.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-08-13T06:47:04.371Z",
+    "role": "student",
+    "phone": null,
+    "profile_picture": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$W54N4Wjycjv8w3R2wobKCC$sqeVwOaTtwtZJxaMFrRKixUDEKfBnBj/pFZ6JmUVBQA=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "hamza",
+    "first_name": "",
+    "last_name": "",
+    "email": "syedzaighumabbas77+sms@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-08-14T03:42:13.988Z",
+    "role": "student",
+    "phone": "03023320393",
+    "profile_picture": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$nuC8gbb6lSDA5GcZLJbJKt$iXszWYY9LZvQW2zOI2V/fY/SpcZmq0E8XOktnB1jXGo=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "teacher006",
+    "first_name": "",
+    "last_name": "",
+    "email": "syedzaighumabbas77+10sms@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-08-14T05:10:17.484Z",
+    "role": "student",
+    "phone": "03023320393",
+    "profile_picture": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "teachers.teacher",
+  "pk": 1,
+  "fields": {
+    "user": [
+      "teacher1"
+    ],
+    "subject": "Mathematics",
+    "salary": "100000.00",
+    "experience": 5
+  }
+},
+{
+  "model": "teachers.teacher",
+  "pk": 2,
+  "fields": {
+    "user": [
+      "teacher2"
+    ],
+    "subject": "Urdu",
+    "salary": "90000.00",
+    "experience": 9
+  }
+},
+{
+  "model": "teachers.teacher",
+  "pk": 3,
+  "fields": {
+    "user": [
+      "teacher005"
+    ],
+    "subject": "Mathematics",
+    "salary": "75000.00",
+    "experience": 5
+  }
+},
+{
+  "model": "students.student",
+  "pk": 1,
+  "fields": {
+    "user": [
+      "ali2"
+    ],
+    "roll_number": null,
+    "department": "Software Engineering",
+    "semester": 7,
+    "cgpa": "3.65",
+    "teacher": 1
+  }
+},
+{
+  "model": "students.student",
+  "pk": 2,
+  "fields": {
+    "user": [
+      "abbas2"
+    ],
+    "roll_number": "SE-10",
+    "department": "Software Engineering",
+    "semester": 4,
+    "cgpa": "3.19",
+    "teacher": 1
+  }
+},
+{
+  "model": "students.student",
+  "pk": 3,
+  "fields": {
+    "user": [
+      "zaighum123"
+    ],
+    "roll_number": "09",
+    "department": "Software Engineering",
+    "semester": 7,
+    "cgpa": "3.65",
+    "teacher": 2
+  }
+},
+{
+  "model": "students.student",
+  "pk": 4,
+  "fields": {
+    "user": [
+      "asad123"
+    ],
+    "roll_number": "10",
+    "department": "Software Engineering",
+    "semester": 7,
+    "cgpa": "3.65",
+    "teacher": 2
+  }
+},
+{
+  "model": "students.student",
+  "pk": 5,
+  "fields": {
+    "user": [
+      "student001"
+    ],
+    "roll_number": "SE-001",
+    "department": "Software Engineering",
+    "semester": 7,
+    "cgpa": "3.65",
+    "teacher": 1
+  }
+},
+{
+  "model": "students.student",
+  "pk": 6,
+  "fields": {
+    "user": [
+      "student005"
+    ],
+    "roll_number": "SE-005",
+    "department": "Software Engineering",
+    "semester": 7,
+    "cgpa": "3.65",
+    "teacher": 1
+  }
+},
+{
+  "model": "students.student",
+  "pk": 7,
+  "fields": {
+    "user": [
+      "student006"
+    ],
+    "roll_number": "SE-006",
+    "department": "Software Engineering",
+    "semester": 7,
+    "cgpa": "3.72",
+    "teacher": 1
+  }
+},
+{
+  "model": "students.student",
+  "pk": 13,
+  "fields": {
+    "user": [
+      "hamza"
+    ],
+    "roll_number": "908",
+    "department": "BSSE",
+    "semester": 1,
+    "cgpa": "0.00",
+    "teacher": null
+  }
+},
+{
+  "model": "students.student",
+  "pk": 15,
+  "fields": {
+    "user": [
+      "teacher006"
+    ],
+    "roll_number": "26387",
+    "department": "Software Engineering",
+    "semester": 6,
+    "cgpa": "3.55",
+    "teacher": 3
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 1,
+  "fields": {
+    "action_time": "2026-08-02T07:21:07.278Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "teachers",
+      "teacher"
+    ],
+    "object_id": "1",
+    "object_repr": "teacher1",
+    "action_flag": 2,
+    "change_message": "[]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 2,
+  "fields": {
+    "action_time": "2026-08-03T11:26:04.905Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "teachers",
+      "teacher"
+    ],
+    "object_id": "1",
+    "object_repr": "teacher1",
+    "action_flag": 2,
+    "change_message": "[]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 3,
+  "fields": {
+    "action_time": "2026-08-03T11:42:47.828Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "teachers",
+      "teacher"
+    ],
+    "object_id": "1",
+    "object_repr": "teacher1",
+    "action_flag": 2,
+    "change_message": "[]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 4,
+  "fields": {
+    "action_time": "2026-08-03T11:51:18.133Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "students",
+      "student"
+    ],
+    "object_id": "1",
+    "object_repr": "ali2",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Teacher\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 5,
+  "fields": {
+    "action_time": "2026-08-03T11:51:29.986Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "students",
+      "student"
+    ],
+    "object_id": "2",
+    "object_repr": "abbas2",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Teacher\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 6,
+  "fields": {
+    "action_time": "2026-08-08T07:12:40.131Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "students",
+      "student"
+    ],
+    "object_id": "3",
+    "object_repr": "zaighum123",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Teacher\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 7,
+  "fields": {
+    "action_time": "2026-08-08T07:12:50.312Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "students",
+      "student"
+    ],
+    "object_id": "4",
+    "object_repr": "asad123",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Teacher\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 8,
+  "fields": {
+    "action_time": "2026-08-09T05:19:17.732Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "accounts",
+      "user"
+    ],
+    "object_id": "10",
+    "object_repr": "asad123",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"password\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 9,
+  "fields": {
+    "action_time": "2026-08-09T05:31:29.767Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "accounts",
+      "user"
+    ],
+    "object_id": "5",
+    "object_repr": "teacher1",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"password\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 10,
+  "fields": {
+    "action_time": "2026-08-12T12:41:13.418Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "accounts",
+      "user"
+    ],
+    "object_id": "1",
+    "object_repr": "admin",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"password\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 11,
+  "fields": {
+    "action_time": "2026-08-14T03:51:03.755Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "accounts",
+      "user"
+    ],
+    "object_id": "14",
+    "object_repr": "teacher005",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"password\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 12,
+  "fields": {
+    "action_time": "2026-08-14T04:03:14.574Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "accounts",
+      "user"
+    ],
+    "object_id": "12",
+    "object_repr": "student001",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"password\"]}}]"
+  }
+}
+]
