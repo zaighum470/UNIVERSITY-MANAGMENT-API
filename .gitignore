@@ -7,6 +7,11 @@ __pycache__/
 venv/
 .venv/
 env/
+home = C:\Users\HP\AppData\Local\Programs\Python\Python313
+include-system-site-packages = false
+version = 3.13.0
+executable = C:\Users\HP\AppData\Local\Programs\Python\Python313\python.exe
+command = C:\Users\HP\AppData\Local\Programs\Python\Python313\python.exe -m venv C:\Users\HP\Desktop\Django\School managment system\venv
 
 # Django
 *.log
@@ -17,7 +22,13 @@ db.sqlite3-journal
 
 # Environment variables
 .env
-
+EMAIL_HOST_USER=email
+EMAIL_HOST_PASSWORD=smtp
+DB_NAME=uni_managment
+DB_USER=uni_admin
+DB_PASSWORD=admin password
+DB_HOST=db
+DB_PORT=5432
 # Test / build artifacts
 .pytest_cache/
 .tox/
