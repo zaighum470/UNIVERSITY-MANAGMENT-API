@@ -9,6 +9,10 @@ class UserRegistrationSerializer(serializers.ModelSerializer):
         write_only=True
     )
 
+    role = serializers.CharField(
+        read_only=True
+    )
+
     class Meta:
         model = User
 
@@ -48,7 +52,10 @@ class UserRegistrationSerializer(serializers.ModelSerializer):
 
         password = validated_data.pop("password")
 
-        user = User(**validated_data)
+        user = User(
+            role="student",
+            **validated_data
+        )
 
         user.set_password(password)
 

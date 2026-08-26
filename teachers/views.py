@@ -18,9 +18,11 @@ from rest_framework.parsers import MultiPartParser, FormParser, JSONParser
 from .permissions import TeacherPermission, TeacherRegisterPermission
 from students.serializers import StudentSerializer
 from .pagination import TeacherPagination
+from student_api.cache_mixin import CacheMixin
 
 
-class TeacherViewSet(viewsets.ModelViewSet):
+class TeacherViewSet(CacheMixin, viewsets.ModelViewSet):
+    cache_prefix = "teachers"
 
     parser_classes = [
         MultiPartParser,

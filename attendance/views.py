@@ -16,15 +16,16 @@ from rest_framework.filters import (
 from .models import Attendance
 from .serializers import AttendanceSerializer
 from .permissions import AttendancePermission
-
 from students.models import Student
 from teachers.models import Teacher
 from courses.models import Course
+from student_api.cache_mixin import CacheMixin
 
 
 class AttendanceViewSet(
-    viewsets.ModelViewSet
+    CacheMixin, viewsets.ModelViewSet
 ):
+    cache_prefix = "attendance"
 
     queryset = Attendance.objects.select_related(
         "student",
