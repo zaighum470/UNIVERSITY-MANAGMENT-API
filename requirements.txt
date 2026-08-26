@@ -1,6 +1,13 @@
 Django==6.0.7
 djangorestframework==3.17.1
+drf-spectacular==0.28.0
 djangorestframework_simplejwt==5.5.1
 django-filter==26.1
+django-redis==5.4.0
 python-dotenv==1.2.2
 pillow==12.3.0
+psycopg[binary]==3.3.4
+
+# Testing
+pytest==9.1.1
+pytest-django==4.14.0

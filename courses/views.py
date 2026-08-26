@@ -5,7 +5,6 @@ from rest_framework import viewsets
 from rest_framework.decorators import action
 from rest_framework.response import Response
 from rest_framework import status
-
 from django_filters.rest_framework import DjangoFilterBackend
 from rest_framework.filters import SearchFilter, OrderingFilter
 
@@ -18,9 +17,11 @@ from .permissions import CoursePermission
 from students.models import Student
 from teachers.models import Teacher
 from rest_framework.exceptions import PermissionDenied
+from student_api.cache_mixin import CacheMixin
 
 
-class CourseViewSet(viewsets.ModelViewSet):
+class CourseViewSet(CacheMixin, viewsets.ModelViewSet):
+    cache_prefix = "courses"
 
     queryset = Course.objects.select_related(
         "teacher",
@@ -206,7 +207,8 @@ class CourseViewSet(viewsets.ModelViewSet):
             serializer.data
         )
 
-class EnrollmentViewSet(viewsets.ModelViewSet):
+class EnrollmentViewSet(CacheMixin, viewsets.ModelViewSet):
+    cache_prefix = "enrollments"
 
     queryset = Enrollment.objects.select_related(
         "student",

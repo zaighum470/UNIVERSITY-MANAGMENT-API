@@ -21,9 +21,10 @@ from .permissions import (
     StudentRegisterPermission,
 )
 from .pagination import StudentPagination
+from student_api.cache_mixin import CacheMixin
 
-
-class StudentViewSet(viewsets.ModelViewSet):
+class StudentViewSet(CacheMixin, viewsets.ModelViewSet):
+    cache_prefix = "students"
 
     parser_classes = [
         MultiPartParser,
@@ -39,7 +40,7 @@ class StudentViewSet(viewsets.ModelViewSet):
     serializer_class = StudentSerializer
 
     permission_classes = [
-        StudentPermission
+        StudentPermission,
     ]
 
     pagination_class = StudentPagination

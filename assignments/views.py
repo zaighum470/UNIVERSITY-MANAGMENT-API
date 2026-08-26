@@ -25,9 +25,11 @@ from .permissions import (
 
 from students.models import Student
 from teachers.models import Teacher
+from student_api.cache_mixin import CacheMixin
 
 
-class AssignmentViewSet(viewsets.ModelViewSet):
+class AssignmentViewSet(CacheMixin, viewsets.ModelViewSet):
+    cache_prefix = "assignments"
 
     queryset = Assignment.objects.select_related(
         "course",
@@ -186,7 +188,8 @@ class AssignmentViewSet(viewsets.ModelViewSet):
         return Response(serializer.data)
 
 
-class SubmissionViewSet(viewsets.ModelViewSet):
+class SubmissionViewSet(CacheMixin, viewsets.ModelViewSet):
+    cache_prefix = "submissions"
 
     queryset = Submission.objects.select_related(
         "assignment",

@@ -7,7 +7,11 @@ from django.urls import (
 
 from django.conf import settings
 from django.conf.urls.static import static
-
+from drf_spectacular.views import (
+    SpectacularAPIView,
+    SpectacularSwaggerView,
+    SpectacularRedocView,
+)
 from rest_framework_simplejwt.views import (
     TokenObtainPairView,
     TokenRefreshView,
@@ -44,11 +48,12 @@ urlpatterns = [
     ),
 
     # JWT
-    path(
-        "api/token/",
+     path(
+        "api/accounts/login/",
         TokenObtainPairView.as_view(),
-        name="token"
+        name="token_obtain_pair",
     ),
+
 
     path(
         "api/token/refresh/",
@@ -92,6 +97,31 @@ urlpatterns = [
         "",
         app_views.index,
         name="frontend-index"
+    ),
+
+    # OpenAPI schema
+    path(
+        "api/schema/",
+        SpectacularAPIView.as_view(),
+        name="schema",
+    ),
+
+    # Swagger UI
+    path(
+        "api/docs/",
+        SpectacularSwaggerView.as_view(
+            url_name="schema"
+        ),
+        name="swagger-ui",
+    ),
+
+    # ReDoc
+    path(
+        "api/redoc/",
+        SpectacularRedocView.as_view(
+            url_name="schema"
+        ),
+        name="redoc",
     ),
 ]
 

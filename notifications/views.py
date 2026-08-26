@@ -12,9 +12,11 @@ from rest_framework.filters import (
 from .models import Notification
 from .serializers import NotificationSerializer
 from .permissions import NotificationPermission
+from student_api.cache_mixin import CacheMixin
 
 
-class NotificationViewSet(viewsets.ModelViewSet):
+class NotificationViewSet(CacheMixin, viewsets.ModelViewSet):
+    cache_prefix = "notifications"
 
     queryset = Notification.objects.select_related(
         "recipient",

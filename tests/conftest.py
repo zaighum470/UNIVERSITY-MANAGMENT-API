@@ -1,6 +1,7 @@
 import pytest
 
 from django.contrib.auth import get_user_model
+from django.core.cache import cache
 
 from rest_framework.test import APIClient
 
@@ -10,6 +11,20 @@ from courses.models import Course, Enrollment
 
 
 User = get_user_model()
+
+
+@pytest.fixture(autouse=True)
+def _locmem_email_backend(settings):
+    """Never attempt real SMTP connections during tests."""
+    settings.EMAIL_BACKEND = (
+        "django.core.mail.backends.locmem.EmailBackend"
+    )
+
+
+@pytest.fixture(autouse=True)
+def _clear_cache():
+    """Clear cache before each test to avoid cross-test contamination."""
+    cache.clear()
 
 
 def make_student(username, email, phone, roll, department, semester, cgpa):

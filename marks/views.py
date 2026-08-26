@@ -4,7 +4,7 @@ from rest_framework.response import Response
 from rest_framework import status
 from rest_framework.exceptions import PermissionDenied
 
-from django.db.models import Avg, Sum
+from django.db.models import Avg, Count
 from django.db.models.functions import Coalesce
 
 from django_filters.rest_framework import DjangoFilterBackend
@@ -16,13 +16,14 @@ from rest_framework.filters import (
 from .models import Mark
 from .serializers import MarkSerializer
 from .permissions import MarkPermission
-
 from students.models import Student
 from teachers.models import Teacher
 from courses.models import Course
+from student_api.cache_mixin import CacheMixin
 
 
-class MarkViewSet(viewsets.ModelViewSet):
+class MarkViewSet(CacheMixin, viewsets.ModelViewSet):
+    cache_prefix = "marks"
 
     queryset = Mark.objects.select_related(
         "student",
@@ -170,7 +171,7 @@ class MarkViewSet(viewsets.ModelViewSet):
             .annotate(
                 avg_marks=Avg("marks_obtained"),
                 avg_total=Avg("total_marks"),
-                student_count=Sum("id"),
+                student_count=Count("id", distinct=True),
             )
         )
 
@@ -189,6 +190,7 @@ class MarkViewSet(viewsets.ModelViewSet):
                 "course_code": row["course__code"],
                 "course_name": row["course__name"],
                 "exam_type": row["exam_type"],
+                "student_count": row["student_count"],
                 "average_marks": round(avg, 2),
                 "average_total": round(total, 2),
                 "average_percentage": percentage,
